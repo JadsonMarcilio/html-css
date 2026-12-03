@@ -94,6 +94,6 @@ footer a:hover {
 /* Celulares e tablets pequenos */
 @media (max-width: 768px) {
     section.imagem {
-        background-attachment: scroll;
+        background-attachment: fixed;
     }
 }
