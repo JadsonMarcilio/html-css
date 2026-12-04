@@ -52,6 +52,7 @@ section.imagem {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.692)
 }
 
 section.imagem#img01 {
@@ -72,6 +73,8 @@ section.imagem p {
     font-size: clamp(22px, 5vw, 60px);
     color: white;
     margin: 2em 0.5em;
+    text-shadow: 2px 2px 2px black;
+    
 }
 
 footer {
@@ -89,11 +92,4 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
-}
-
-/* Celulares e tablets pequenos */
-@media (max-width: 768px) {
-    section.imagem {
-        background-attachment: fixed;
-    }
 }
